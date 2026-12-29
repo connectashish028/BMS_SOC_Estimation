@@ -41,7 +41,7 @@ Various metrics from the BMS have been stored in InfluxDB over several weeks, al
 ## Getting Started
 
 1. Clone this repository: `git clone <repository_url>`
-2. Open the Jupyter Notebook (`BMS_SOC_Estimation.ipynb`) in Google Colab or your preferred environment.
+2. Open the Jupyter Notebook (`bms_ml.ipynb`) in Google Colab or your preferred environment.
 3. Run the code cells sequentially to follow the analysis and implementation steps.
 
 ## Libraries Used
@@ -51,6 +51,9 @@ Various metrics from the BMS have been stored in InfluxDB over several weeks, al
 - Plotly
 - Seaborn
 - Matplotlib
+- PyArrow (reads the parquet file)
+- scikit-learn
+- XGBoost
 
 ## Skills Demonstrated
 
